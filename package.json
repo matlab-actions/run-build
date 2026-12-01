@@ -24,7 +24,7 @@
         "@actions/core": "^3.0.0",
         "@actions/exec": "^3.0.0",
         "@actions/github": "^9.1.1",
-        "common-utils": "github:matlab-actions/common-utils#v2.5.1"
+        "common-utils": "github:matlab-actions/common-utils#v2.6.0"
     },
     "devDependencies": {
         "@types/jest": "^30.0.0",
